@@ -1,4 +1,2 @@
-# bolicho
-# ecom
-# ecom
-# ecom
+# ecomerce app
+
